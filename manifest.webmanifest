@@ -1,0 +1,47 @@
+{
+  "id": "./",
+  "name": "eCPGE English",
+  "short_name": "eCPGE",
+  "description": "English practice and guided learning for MPSI 1, MPSI 2, and TSI.",
+  "lang": "en",
+  "start_url": "./?source=installed#home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0865ab",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Learn",
+      "url": "./#learn",
+      "description": "Find practice and guided lessons"
+    },
+    {
+      "name": "My progress",
+      "url": "./#progress",
+      "description": "Review your learning progress"
+    }
+  ]
+}
