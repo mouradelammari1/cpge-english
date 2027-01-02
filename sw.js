@@ -1,5 +1,5 @@
-/* eCPGE app shell. Generated release: 4-24338130a86a. */
-const RELEASE='4-24338130a86a';
+/* eCPGE app shell. Generated release: 4-8dd203f3bd64. */
+const RELEASE='4-8dd203f3bd64';
 const SCOPE=self.registration.scope;
 const CACHE_PREFIX='ecpge-shell:'+encodeURIComponent(SCOPE)+':';
 const CACHE_NAME=CACHE_PREFIX+RELEASE;
